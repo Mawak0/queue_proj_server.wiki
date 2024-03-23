@@ -1,2 +1,4 @@
 'done' - запрос выполнен успешно
 'fail' - произошла ошибка при выполнении запроса
+"error: user_not_in_queue"
+"error: user_already_in_queue"
