@@ -1,6 +1,6 @@
 **Запись в очереди**
 Представляет собой список следующего вида:
-[user_id, position, adding_time]
+[user_id, position, adding_time, user_name]
 где
 <code>
 user_id: <str> #идентификатор пользователя(скрыт по соображениям безопасности)
