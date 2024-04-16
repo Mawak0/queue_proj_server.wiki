@@ -79,3 +79,20 @@
 </code>
 
 ***
+
+***
+
+*/queues/get_queue_description*
+Тип запроса: POST
+*Описание*:
+Получить описание очереди
+*Входные параметры:*
+<code>
+'queue_identifier': <str> #идентификатор очереди
+</code>
+*Входные параметры:*
+<code>
+'queue_description': <str> #описание очереди
+</code>
+
+***
